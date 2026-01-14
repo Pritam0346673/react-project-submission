@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --primary-bg: #0f172a; /* Slate 900 */
+  --secondary-bg: #1e293b; /* Slate 800 */
+  --accent: #f59e0b; /* Amber 500 */
+  --text-primary: #f8fafc; /* Slate 50 */
+  --text-secondary: #94a3b8; /* Slate 400 */
+  --border-color: #334155;
+  --font-family: 'Outfit', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  background-color: var(--primary-bg);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--primary-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--secondary-bg);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+/* Utilities */
+.container { 
+    max-width: 1400px; 
+    margin: 0 auto; 
+    padding: 2rem; 
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background: var(--secondary-bg);
+    border-radius: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--border-color);
+}
+
+.title-group h1 {
+    font-size: 2rem; 
+    font-weight: 700; 
+    color: var(--text-primary); 
+    margin: 0; 
+    letter-spacing: -0.025em;
+}
+.title-group h1 span {
+    color: var(--accent);
+}
+
+.title-group p {
+    color: var(--text-secondary); 
+    margin: 0.25rem 0 0 0;
+    font-size: 0.9rem;
+}
+
+.card { 
+    background: var(--secondary-bg); 
+    border-radius: 16px; 
+    padding: 1.5rem; 
+    box-shadow: 0 4px 20px -1px rgba(0, 0, 0, 0.2); 
+    border: 1px solid var(--border-color);
+}
+
+/* PrimeReact Overrides for Dark Theme integration */
+.p-component {
+    font-family: var(--font-family) !important;
+    font-size: 0.95rem;
+}
+
+.p-datatable .p-datatable-thead > tr > th {
+    background: var(--primary-bg);
+    color: var(--text-secondary);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.p-datatable .p-datatable-tbody > tr {
+    background: var(--secondary-bg);
+    color: var(--text-primary);
+}
+
+.p-datatable .p-datatable-tbody > tr:not(.p-highlight):hover {
+    background: #334155 !important;
+}
+
+.p-datatable .p-datatable-tbody > tr.p-highlight {
+    background: rgba(245, 158, 11, 0.15) !important;
+    color: var(--accent) !important;
+}
+
+.p-paginator {
+    background: var(--secondary-bg);
+    border-top: 1px solid var(--border-color);
+}
+
+.p-checkbox .p-checkbox-box.p-highlight {
+    background: var(--accent);
+    border-color: var(--accent);
+}
